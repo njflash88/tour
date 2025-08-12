@@ -1,12 +1,13 @@
 import React from 'react'
-
+import img from "../assets/DSC_0888.JPG"
+import Title from './Title'
 const About = () => {
   return (
    <section className="about" id="about">
-   <h2>about <span className="text-secondary">us</span></h2>
+   <Title title="about" subtitle="us"/>
    <div className="about-content">
       <div className="about-img">
-         <img src="/src/image/DSC_0888.JPG" alt="about the cat"/>
+         <img src={img} alt="about the cat"/>
       </div>
       <div className="text">
          <h3>Explore the Difference</h3>

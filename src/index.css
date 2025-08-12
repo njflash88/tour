@@ -217,7 +217,7 @@ span{
   position: relative;
 }
 .hero{
-  background: url(/src/image/pic1.webp) center/cover no-repeat;
+  background: url(/src/assets/pic1.webp) center/cover no-repeat;
   color: #fff;
   position: relative;
   text-align: center;

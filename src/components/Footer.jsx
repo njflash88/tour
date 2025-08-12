@@ -1,30 +1,17 @@
 import React from 'react'
+import SocialLink from "./SocialLink"
+import PageLinks from './PageLinks'
 
 const Footer = () => {
   return (
    <footer className="footer" id="footer">
    <div className="footer-menu">
-      <ul className="menu-list">
-         <li className="menu-item"><a href="#">Home</a></li>
-         <li className="menu-item"><a href="#about">About</a></li>
-         <li className="menu-item"><a href="#services">Services</a></li>
-         <li className="menu-item"><a href="#tours">Tours</a></li>
-      </ul>
+      <PageLinks groupName={"menu-list"} itemName={"menu-item"} />
    </div>
    <div className="footer-icon-menu">
-      <ul className="icon-list">
-         <li className="icon-item">
-            <a  href="http://facebook.com"><i className="fa-brands fa-facebook"></i>
-            </a></li>
-         <li className="icon-item">
-            <a  href="http://instagram.com"><i className="fa-brands fa-instagram"></i>
-            </a></li>
-         <li className="icon-item">
-            <a  href="http://twitter.com"><i className="fa-brands fa-square-x-twitter"></i>
-            </a></li>
-      </ul>
+      <SocialLink/>
    </div>
-   <p>Copyright &copy; <span id="date"></span> All Rights Reserved</p>
+   <p>Copyright &copy; <span id="date">{new Date().getFullYear()}</span> All Rights Reserved</p>
 </footer>
   )
 }
